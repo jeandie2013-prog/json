@@ -1,0 +1,35 @@
+[
+  {
+    "id":"8553920135330",
+    "title":"Provitalize | Best Natural Menopause Probiotic",
+    "link":"https://thebbco.com/products/provitalize",
+    "description":"Provitalize Helps Women Of All Ages To Achieve MenoBliss",
+    "price":53,
+    "image_link":"https://thebbco.com/cdn/shop/files/pro_56ca6587-6e5b-4f30-b986-674617486ba0_5000x.png?v=1771216745",
+    "categories":["bestsellers","women","menobliss","supplements"],
+    "inventory_quantity":25,
+    "inventory_policy":1
+  },
+  {
+    "id":"8559053308066",
+    "title":"Previtalize | Best Natural Weight Loss Super Prebiotic",
+    "link":"https://thebbco.com/products/previtalize",
+    "description":"Previtalize is our super prebiotic blend that is specifically formulated to promote digestion, metabolism and overall gut health.",
+    "price":49,
+    "image_link":"https://thebbco.com/cdn/shop/files/newPrivitalize_packing_1_2000x.png?v=1746701037",
+    "categories":["bestsellers","women","menobliss","supplements"],
+    "inventory_quantity":30,
+    "inventory_policy":1
+  },
+  {
+    "id":"8559059927202",
+    "title":"Slim Gut Bundle",
+    "link":"https://thebbco.com/products/slim-gut-starter-pack",
+    "description":"Many customers reported significant and consistent changes after adding Prebiotics to Probiotics.",
+    "price":89,
+    "image_link":"https://thebbco.com/cdn/shop/files/1_PRE-Q3-SNS_2000x.png?v=1758606626",
+    "categories":[bestsellers","women","menobliss","supplements"],
+    "inventory_quantity":5,
+    "inventory_policy":1
+  }
+]
